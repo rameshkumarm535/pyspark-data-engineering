@@ -32,3 +32,9 @@ data/processed/*
 # Keep empty data folders in Git
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Ignore processed output files
+data/processed/*
+
+# Keep empty processed directory
+!data/processed/.gitkeep

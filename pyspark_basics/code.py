@@ -1,5 +1,5 @@
-from pyspark.sql import SparkSession
-from pyspark.sql.functions import col
+from pyspark.sql import SparkSession  # type: ignore[import-not-found]
+from pyspark.sql.functions import col  # type: ignore[import-not-found]
 
 spark = SparkSession.builder.appName("PySparkBasics").getOrCreate()
 

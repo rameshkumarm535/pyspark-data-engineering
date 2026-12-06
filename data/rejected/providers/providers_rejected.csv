@@ -1,0 +1,4 @@
+provider_id,provider_name,npi,provider_type,specialty,state,network_status,effective_date,termination_date,reject_reason
+PRV000002,Healthcare Provider 2,ABC123,Hospital,Pediatrics,AZ,IN_NETWORK,2025-11-15,,Conflicting NPI
+PRV000004,Healthcare Provider 4,1602632297,Clinic,Dermatology,XX,IN_NETWORK,2023-04-13,,Invalid State
+PRV000002,Healthcare Provider 2,1726600539,Hospital,Pediatrics,AZ,IN_NETWORK,2025-11-15,,Conflicting NPI
